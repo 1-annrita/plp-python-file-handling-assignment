@@ -1,0 +1,4 @@
+My name in Ginny.
+I am a PLP talent.
+I come from Benin.
+I love Python!
